@@ -1,0 +1,28 @@
+c:\c#\bin\Debug\net10.0\c#.exe
+c:\c#\bin\Debug\net10.0\c#.deps.json
+c:\c#\bin\Debug\net10.0\c#.runtimeconfig.json
+c:\c#\bin\Debug\net10.0\c#.dll
+c:\c#\bin\Debug\net10.0\c#.pdb
+c:\c#\obj\Debug\net10.0\c#.GeneratedMSBuildEditorConfig.editorconfig
+c:\c#\obj\Debug\net10.0\c#.AssemblyInfoInputs.cache
+c:\c#\obj\Debug\net10.0\c#.AssemblyInfo.cs
+c:\c#\obj\Debug\net10.0\c#.csproj.CoreCompileInputs.cache
+c:\c#\obj\Debug\net10.0\c#.dll
+c:\c#\obj\Debug\net10.0\refint\c#.dll
+c:\c#\obj\Debug\net10.0\c#.pdb
+c:\c#\obj\Debug\net10.0\c#.genruntimeconfig.cache
+c:\c#\obj\Debug\net10.0\ref\c#.dll
+c:\Users\Roberto Almeida\c#\bin\Debug\net10.0\c#.exe
+c:\Users\Roberto Almeida\c#\bin\Debug\net10.0\c#.deps.json
+c:\Users\Roberto Almeida\c#\bin\Debug\net10.0\c#.runtimeconfig.json
+c:\Users\Roberto Almeida\c#\bin\Debug\net10.0\c#.dll
+c:\Users\Roberto Almeida\c#\bin\Debug\net10.0\c#.pdb
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.AssemblyInfoInputs.cache
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.AssemblyInfo.cs
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.csproj.CoreCompileInputs.cache
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.dll
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\refint\c#.dll
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.pdb
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.genruntimeconfig.cache
+c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\ref\c#.dll
