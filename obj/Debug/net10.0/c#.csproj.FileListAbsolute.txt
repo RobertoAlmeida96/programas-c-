@@ -26,3 +26,4 @@ c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\refint\c#.dll
 c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.pdb
 c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.genruntimeconfig.cache
 c:\Users\Roberto Almeida\c#\obj\Debug\net10.0\ref\c#.dll
+C:\Users\Roberto Almeida\c#\obj\Debug\net10.0\c#.sourcelink.json
